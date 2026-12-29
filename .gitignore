@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+server/uploads/*
+!server/uploads/.gitkeep
+sample.glb
+model-check/
+test-product.png
